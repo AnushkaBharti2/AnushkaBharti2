@@ -99,23 +99,6 @@ An AI-powered platform that recommends career paths based on user skills and int
 
 ---
 
-## 📈 GitHub Stats
-
-<!-- Replace YOUR_USERNAME with your GitHub username -->
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
-
----
-
-## 🤝 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/anushka-bharti-191182391
-- Email: your-email@example.com
-
----
-
 ⭐ *"Learning something new every day and building solutions that create real-world impact."*
 ```
 
